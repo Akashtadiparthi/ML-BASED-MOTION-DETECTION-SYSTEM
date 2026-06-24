@@ -1,0 +1,6 @@
+venv/
+test_videos/
+__pycache__/
+yolov5/
+dataset/
+*.mp4
